@@ -2,7 +2,7 @@ OpenWeatherMapの現在天気API（たぶん他のも）は `q=city_name,country
 
 https://api.openweathermap.org/data/2.5/weather?appid=e3fd219fa4ed7117d68e9fcbda3b298e&q=Richmond,US&units=metric
 
-{
+```{
     "coord": {
         "lon": -122.35,
         "lat": 37.94
@@ -14,3 +14,4 @@ https://api.openweathermap.org/data/2.5/weather?appid=e3fd219fa4ed7117d68e9fcbda
     "name": "Richmond",
     "cod": 200
 }
+```
