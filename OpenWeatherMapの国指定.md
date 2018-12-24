@@ -16,3 +16,5 @@ https://api.openweathermap.org/data/2.5/weather?appid=e3fd219fa4ed7117d68e9fcbda
     "cod": 200
 }
 ```
+
+国指定を見つけた時は、city_listを検索する前に、preferred_list テーブルを使って id を選択するロジックをやめるか変更するかしないといけないと思ったが結局同じ国に複数あるときはこのロジックが必要なのでそのままにする。
