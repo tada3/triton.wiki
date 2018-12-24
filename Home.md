@@ -1,5 +1,5 @@
 Welcome to the triton wiki!
 
 
-[hoge](OpenWeatherMapの国指定)
+[[OpenWeatherMapの国指定]]
 
