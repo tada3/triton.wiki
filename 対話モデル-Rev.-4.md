@@ -13,4 +13,7 @@
 * じゃあね -> GuideIntent
 「さようなら」、「じゃあね」もTomete Intentにする。
 
+### 深センの対応
+
+
 
