@@ -1,0 +1,16 @@
+### リリース予定日: 2019/1/??
+
+### パリの音声認識結果の揺らぎを吸収
+* パリイ
+* r
+* あり
+
+### セッション終了を促す発話
+* バイバイ -> SessionEndedRequest
+* 終わり -> SessionEndedRequest
+* ストップ -> SessionEndedRequest
+* さようなら -> GuideIntent
+* じゃあね -> GuideIntent
+「さようなら」、「じゃあね」もTomete Intentにする。
+
+
